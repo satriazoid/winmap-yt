@@ -168,7 +168,7 @@ Solusi yang ada (mpv, VLC) terlalu umum atau tidak punya skin Winamp yang famili
 - [x] Semua item di §5 lulus test
 - [x] Manual test di Win10 IoT LTSC
 - [x] Installed size < 50MB
-- [x] RAM idle < 120MB
+- [x] RAM idle < 60MB
 - [x] No crash 24 jam idle
 - [x] Skin `.wsz` real bekerja
 - [x] 403 recovery bekerja
