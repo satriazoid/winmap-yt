@@ -9,8 +9,8 @@ Mpv::Mpv() {
   mpv_set_option_string(h, "audio-display", "no");
   mpv_set_option_string(h, "video", "no");
   mpv_set_option_string(h, "cache", "yes");
-  mpv_set_option_string(h, "demuxer-max-bytes", "32MiB");
-  mpv_set_option_string(h, "demuxer-readahead-secs", "20");
+  mpv_set_option_string(h, "demuxer-max-bytes", "16MiB");
+  mpv_set_option_string(h, "demuxer-readahead-secs", "15");
   mpv_initialize(h);
   eventThread = std::thread([this]{ loop(); });
 }

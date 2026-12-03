@@ -21,7 +21,7 @@ smooth seeking, keyboard control and network-error recovery first-class requirem
 - Keyboard-first control.
 - Compact Winamp 2.x look: main window ~275x116 px, playlist editor, play stack.
 - Load real `.wsz` Winamp 2.x skins; fall back to a built-in theme when none is present.
-- Idle RAM under ~120 MB, CPU near 0% when paused, single-digit % while playing.
+- Idle RAM under ~60 MB, playing under ~90 MB; CPU near 0% when paused, single-digit % while playing. (Budget option A: `demuxer-max-bytes=16MiB`, `readahead=15s`.)
 
 ## Non-Goals
 

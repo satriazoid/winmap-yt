@@ -25,7 +25,7 @@ Solusi yang ada (mpv, VLC) terlalu umum atau tidak punya skin Winamp yang famili
 ### Tujuan Bisnis
 - [x] Membangun MVP dalam 1 sprint (2 minggu)
 - [x] Installed size < 50MB (dengan UPX pada mpv-2.dll)
-- [x] RAM idle < 120MB, CPU ~0% saat paused
+- [x] RAM idle < 60MB, playing < 90MB, CPU ~0% saat paused
 
 ### Sasaran Pengguna
 - [x] Paste URL YouTube → audio main otomatis
@@ -40,10 +40,10 @@ Solusi yang ada (mpv, VLC) terlalu umum atau tidak punya skin Winamp yang famili
 | Metrik | Target | Cara Ukur |
 |--------|--------|-----------|
 | Waktu first audio | < 5s ( koneksi baik) | Stopwatch dari paste URL |
-| RAM idle | < 120MB | Task Manager / `get-process` |
+| RAM idle | < 60MB (playing < 90MB) | Task Manager / `get-process` |
 | CPU paused | ~0% | Task Manager |
-| Installed size | < 50MB | `dir /s` / Explorer |
-| Seek latency | < 200ms | Subjektif + mpv log |
+| Installed size | < 50MB (UPX mpv-2.dll only) | `dir /s` / Explorer |
+| Seek latency | < 200ms (target) | Subjektif + mpv log |
 
 ## 4. Persona Pengguna
 
@@ -107,7 +107,7 @@ Solusi yang ada (mpv, VLC) terlalu umum atau tidak punya skin Winamp yang famili
 | Kategori | Requirement |
 |----------|-------------|
 | Platform | Windows 10 IoT LTSC 2021 (1809+) |
-| RAM idle | < 120MB |
+| RAM idle | < 60MB (playing < 90MB) |
 | CPU idle | ~0% |
 | Disk | < 50MB installed (UPX mpv-2.dll) |
 | Startup | < 2s ke window |
@@ -202,6 +202,12 @@ Tidak ada — semua resolved di conversation:
 
 ---
 **Implementation Plan:** `docs/superpowers/plans/2026-12-03-winamp-youtube-player.md`  
+**Design Doc:** `docs/superpowers/specs/2026-12-03-winamp-youtube-player-design.md`
+
+---
+**Design Doc:** `docs/superpowers/specs/2026-12-03-winamp-youtube-player-design.md`  
+**Implementation Plan:** `docs/superpowers/plans/2026-12-03-winamp-youtube-player.md`  
+**Design Doc:** `docs/superpowers/specs/2026-12-03-winamp-youtube-player-design.md`  
 **Design Doc:** `docs/superpowers/specs/2026-12-03-winamp-youtube-player-design.md`
 **Design Doc:** `docs/superpowers/specs/2026-12-03-winamp-youtube-player-design.md`
 
