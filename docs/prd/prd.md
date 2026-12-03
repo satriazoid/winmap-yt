@@ -206,3 +206,7 @@ Tidak ada — semua resolved di conversation:
 
 ---
 **Implementation Plan:** `docs/superpowers/plans/2026-12-03-winamp-youtube-player.md`
+**Design Doc:** `docs/superpowers/specs/2026-12-03-winamp-youtube-player-design.md`
+
+---
+**Implementation Plan:** `docs/superpowers/plans/2026-12-03-winamp-youtube-player.md`
