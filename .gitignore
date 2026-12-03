@@ -23,6 +23,7 @@
 *.opt
 *.vcxproj.filters
 *.vcxproj.user
-third_party/mpv/mpv-2.dll
-third_party/mpv/libmpv.lib
+third_party/mpv/
+third_party/imgui/
 tools/yt-dlp.exe
+assets/skins/default/*.wsz
