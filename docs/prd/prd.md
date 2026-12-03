@@ -194,11 +194,15 @@ Solusi yang ada (mpv, VLC) terlalu umum atau tidak punya skin Winamp yang famili
 
 Tidak ada — semua resolved di conversation:
 - Media engine: libmpv ✅
-- Skin: `.wsz` real ✅
+- Skin: `.wzz` real ✅
 - yt-dlp: resolve-at-add ✅
 - Distribution: standalone exe ✅
 - Project name: winmapyt ✅
 - Packaging: UPX mpv-2.dll only ✅
+
+---
+**Implementation Plan:** `docs/superpowers/plans/2026-12-03-winamp-youtube-player.md`
+**Design Doc:** `docs/superpowers/specs/2026-12-03-winamp-youtube-player-design.md`
 
 ---
 **Implementation Plan:** `docs/superpowers/plans/2026-12-03-winamp-youtube-player.md`
